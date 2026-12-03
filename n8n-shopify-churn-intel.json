@@ -1,0 +1,35 @@
+{
+  "name": "IndexSentinel — Shopify App Store Pricing & Rating Monitor",
+  "nodes": [
+    {
+      "parameters": {"rule": {"interval": [{"field": "days", "daysInterval": 1}]}},
+      "id": "daily-trigger",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://indexsentinelapp.com/api/v1/data/shopify-app/klaviyo",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {"name": "X-IndexSentinel-API-Key", "value": "={{$env.INDEXSENTINEL_API_KEY || 'PASTE_YOUR_KEY_HERE'}}"}
+          ]
+        },
+        "options": {}
+      },
+      "id": "http-shopify-app",
+      "name": "Fetch Shopify App Listing",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Daily Schedule": {"main": [[{"node": "Fetch Shopify App Listing", "type": "main", "index": 0}]]}
+  },
+  "active": false,
+  "settings": {"executionOrder": "v1"}
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "indexsentinel-data": {
+      "command": "python",
+      "args": ["/path/to/indexsentinel_mcp.py"],
+      "env": {
+        "INDEXSENTINEL_API_KEY": "YOUR_7_DAY_FREE_OR_PRO_API_KEY"
+      }
+    }
+  }
+}
