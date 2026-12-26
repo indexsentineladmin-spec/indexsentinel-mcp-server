@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.indexsentinelapp/noindex-checker",
+  "title": "IndexSentinel noindex checker",
+  "description": "Free noindex and indexability check: HTML, X-Robots-Tag header and page after JavaScript.",
+  "version": "1.0.1",
+  "websiteUrl": "https://indexsentinelapp.com/noindex-checker",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indexsentinelapp.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/indexsentineladmin-spec/indexsentinel-mcp-server",
+    "source": "github",
+    "id": "1481845354",
+    "subfolder": "noindex-checker"
+  },
+  "icons": [
+    {
+      "src": "https://indexsentinelapp.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://indexsentinelapp.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ]
+}
